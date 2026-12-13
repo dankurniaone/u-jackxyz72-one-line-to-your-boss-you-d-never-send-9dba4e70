@@ -1,8 +1,11 @@
+#!/usr/bin/env python3
+"""One line to your boss you'd never send."""
+
 import os
 
 LINE = (
-    "You texted 'no rush' at 11:47 p.m. on my honeymoon, "
-    "then '??' at 11:49 \u2014 which one should I frame?"
+    "You approved my PTO, then held the offsite in my kitchen; "
+    "my cat has taken notes since 9:04 and wants a title."
 )
 
 
