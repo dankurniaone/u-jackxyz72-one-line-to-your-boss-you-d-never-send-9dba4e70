@@ -4,18 +4,18 @@
 import os
 
 LINE = (
-    "You approved my PTO, then held the offsite in my kitchen; "
-    "my cat has taken notes since 9:04 and wants a title."
+    'I automated your 6:12 a.m. "thoughts?" pings with a bot that only '
+    'says "On it"; you promoted it for being responsive.'
 )
 
 
-def main():
-    assert 1 <= len(LINE) <= 200, "entry must be 1-200 characters"
-    assert "\n" not in LINE and "  " not in LINE, "one clean line only"
+def main() -> None:
+    if not 1 <= len(LINE) <= 200 or "\n" in LINE or "  " in LINE:
+        raise ValueError("entry must be one line of 1-200 characters")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(LINE)
 
 
 if __name__ == "__main__":
